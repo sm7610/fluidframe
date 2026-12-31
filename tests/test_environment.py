@@ -221,7 +221,6 @@ def test_episode_reproducibility():
         stop_sim_time=1.0,
         nx=32,  # small grid size for faster testing
         nz=32,
-        save_metrics=True,
     )  # initialise shear flow environment
     Ke = []
     for _ in range(2):
